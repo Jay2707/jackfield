@@ -5,9 +5,9 @@
 An open-source agent builder that works like a modular synth. Models, tools and memory are modules. You connect them
 with patch cables, watch every step of a run, and deploy with one click.
 
-[![A run in Jackfield: the agent looks up an order, waits for approval, issues the refund, and the run is replayed](docs/images/demo.webp)](docs/jackfield-demo.mp4)
+![Demo of Jackfield: swap the model with a cable, run an agent that waits for approval, replay it, watch a failover, compare models, deploy and chat](docs/images/demo.webp)
 
-**[Watch the full demo](docs/jackfield-demo.mp4)** (72 seconds, no sound)
+[Download this demo as a video](docs/jackfield-demo.mp4) (72 seconds, no sound, 3.6 MB)
 
 ## Run it
 
