@@ -73,7 +73,7 @@ export default function Home() {
               <Link href="/studio" className="btn btn-go mt-6 !min-h-11 !px-5">Open the studio</Link>
             </div>
             <div>
-              <pre className="screen overflow-x-auto px-4 py-3.5 !text-[13px]">{`docker compose up\n# then open http://localhost:3000`}</pre>
+              <pre className="screen overflow-x-auto px-4 py-3.5 !text-[13px]">{`git clone https://github.com/Jay2707/jackfield \\\n  && cd jackfield && docker compose up\n# then open http://localhost:3000`}</pre>
               <dl className="rule mt-6 border-y border-edge text-[15px]">{[["Orchestration", "LangGraph, with Postgres checkpoints"], ["Models", "Claude, OpenAI, Gemini, any OpenAI-compatible server"], ["Tools", "MCP over HTTP and stdio, plus a QuickJS sandbox"], ["State", "PostgreSQL for truth, Redis for speed"], ["Web", "Next.js, React Flow, server-sent events"]].map(([k, v]) => <div key={k} className="flex gap-4 py-2"><dt className="w-32 flex-none font-semibold">{k}</dt><dd className="text-ink-2">{v}</dd></div>)}</dl>
             </div>
           </div>

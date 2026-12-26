@@ -12,6 +12,10 @@ with patch cables, watch every step of a run, and deploy with one click.
 You need Docker. You do not need an API key.
 
 ```bash
+git clone https://github.com/Jay2707/jackfield && cd jackfield
+```
+
+```bash
 docker compose up
 ```
 
